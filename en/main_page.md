@@ -15,4 +15,18 @@ Welcome to Ogidni's official wiki! For Russian version, go [here](/Noliuss/ikiw-
             <a href="/Noliuss/ikiw-ogidnI/wiki/mechanics">Mechanics</a>
         </td>
     </tr>
+    <tr>
+        <td>
+            <a href="https://discord.gg/WXU5XNCNCF"><img height="32px" src="/Noliuss/ikiw-ogidnI/wiki/resources/trash_bag.png"></a>
+        </td>
+        <td align="center">
+            <a href="https://discord.gg/WXU5XNCNCF">Discord server</a>
+        </td>
+        <td>
+            <a href="/Noliuss/ikiw-ogidnI/wiki/rules"><img height="32px" src="/Noliuss/ikiw-ogidnI/wiki/resources/book_space_law.png"></a>
+        </td>
+        <td align="center">
+            <a href="/Noliuss/ikiw-ogidnI/wiki/rules">Rules</a>
+        </td>
+    </tr>
 </table>
