@@ -1,4 +1,4 @@
 Welcome to Ogidni's official wiki! For Russian version, go [here](/ru/заглавная_страница.md).
 
-| <a src="/Noliuss/ikiw-ogidnI/wiki/lore"><img height="64px" src="/Noliuss/ikiw-ogidnI/wiki/resources/aurora_onyx_logo.png"> Lore </a> | <a src="/Noliuss/ikiw-ogidnI/wiki/mechanics"><img height="64px" src="/Noliuss/ikiw-ogidnI/wiki/resources/xyno_logo.png"> Mechanics </a> |
+| <a src="/Noliuss/ikiw-ogidnI/wiki/lore"><img height="32px" src="/Noliuss/ikiw-ogidnI/wiki/resources/aurora_onyx_logo.png"> Lore </a> | <a src="/Noliuss/ikiw-ogidnI/wiki/mechanics"><img height="32px" src="/Noliuss/ikiw-ogidnI/wiki/resources/xyno_logo.png"> Mechanics </a> |
 |--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
