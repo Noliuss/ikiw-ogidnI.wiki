@@ -1,4 +1,4 @@
 !(ogidnI - )xynO revres fo ikiw laiciffo ot emocleW
 
-| [Russian](/ru/заглавная_страница.md) | [English](/en/main_page.md) |
+| [Russian](/Noliuss/ikiw-ogidnI/wiki/ru/заглавная_страница.md) | [English](/Noliuss/ikiw-ogidnI/wiki/en/main_page.md) |
 |--------------------------------------|-----------------------------|
